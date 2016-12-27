@@ -11,4 +11,5 @@
 | less      | Es un `more` más poderoso |
 | more      | Permite pasar paginas on demanda |
 | cat       | Devolver una porción de datos up-to-bottom |
-| tac       | Devolver una porción de contenido de bottom-to-up|
+| tac       | Devolver una porción de contenido de bottom-to-up |
+| split     | Separar un archivo en varios                       |
